@@ -20,6 +20,9 @@
 - [Benchmarks](Benchmarks)
 - [FAQ](FAQ)
 
+**Legal**
+- [Licensing](Licensing)
+
 ---
 [Repository](https://github.com/DanijelTech/Forksploit-open) ·
 [Report an issue](https://github.com/DanijelTech/Forksploit-open/issues)

@@ -2,6 +2,17 @@
 
 **ForkSploit is an audit-and-offensive platform for EVM smart contracts that, under strict operator control, proves a contract is vulnerable — and proves it by action: by executing the exploit against the real chain state and moving the extracted funds to the recovery wallet.**
 
+> **⚠️ USE AT YOUR OWN RISK — THE AUTHORS ACCEPT NO LIABILITY.**
+> **ForkSploit is provided "AS IS", without warranty of any kind. It signs and
+> sends REAL transactions and can move REAL funds. It can cause loss of funds,
+> loss of access, legal consequences, or other harm. You use it entirely at your
+> own risk and under your own full responsibility, and the authors and copyright
+> holders accept NO liability whatsoever for any consequences of its use, misuse
+> or inability to use it — to you or to any third party. Use it ONLY on
+> contracts you own, on contracts for which you have the owner's written
+> permission, or on test networks. Unauthorised use against third-party
+> contracts is illegal.**
+
 > The result is not *"we found a pattern that could be a vulnerability"* but
 > **"this contract lost X ETH/ETC (or X ERC tokens) in this way — here is the path, here is the proof."**
 
@@ -21,6 +32,7 @@
 | See which chains/assets are supported | **[Chains and RPC](Chains-and-RPC)** |
 | Know exactly what it cannot do (honest) | **[Limitations](Limitations)** |
 | Compare against Echidna on a real contract | **[Benchmarks](Benchmarks)** |
+| Understand the licensing (multi-license per component) | **[Licensing](Licensing)** |
 | Get answers to common questions | **[FAQ](FAQ)** |
 
 ---
